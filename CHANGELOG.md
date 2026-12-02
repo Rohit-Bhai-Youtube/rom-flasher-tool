@@ -11,3 +11,7 @@
 ## v1.2.3 - 2026-10-20
 
 - Remote feature flags: cards can be switched off and a notice shown from romflasher.in/app-config.json
+
+## v1.6.1 - 2026-12-02
+
+- Pure Deep AMOLED Black (#000000) background, splash, and system bars; crystal-clear neutral water glass dock without color tint

@@ -1,7 +1,6 @@
-# ⚡ ROM Flasher Tool v1.5.0
+# ⚡ ROM Flasher Tool v1.6.1
 
 ### What's New:
-- **English-Only Experience:** Removed Hinglish text and the language switcher popup across the app for a cleaner, consistent UI.
-- **Liquid Glass Update Gate:** Upgraded the in-app update dialog with Liquid Glass styling and improved changelog readability.
-- **Unified Section Spacing:** Aligned the Root tab top header-to-card spacing cleanly to match the Tools section.
-- **Under-the-Hood Stability:** Restored VBMeta Disabler & GSI Flasher engines with full release build verification.
+- **Pure Deep AMOLED Black (`#000000`) Theme:** Switched the entire dashboard, Material surfaces, splash screen, and system bars to true `#000000` AMOLED black with zero colored background haze.
+- **Crystal-Clear Water Glass Dock:** Removed the slate-blue and accent color tints inside `LiquidGlassDockBar` for pure, neutral water-like refractive transparency while preserving 120Hz droplet physics.
+- **OLED Card Contrast:** Deepened Liquid Glass card fills to pure black tones so glowing borders, status pills, and text stand out sharply on AMOLED displays.
