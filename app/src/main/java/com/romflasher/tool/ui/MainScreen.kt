@@ -908,7 +908,7 @@ fun MainDashboardScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color(0xFF07080C))
+            .background(Color.Black)
     ) {
         Box(
             modifier = Modifier
@@ -920,8 +920,7 @@ fun MainDashboardScreen(
                     drawLayer(dockBackdropLayer)
                 }
         ) {
-            // Dynamic Ambient Fluid Canvas (Neon Mint, Apple Azure, Cyber Violet floating orbs)
-            AmbientFluidCanvas()
+            // Pure Deep AMOLED Black (#000000) background with zero ambient color wash
 
             val bgBlur by androidx.compose.animation.core.animateDpAsState(
                 targetValue = if (overlayOpen && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) 18.dp else 0.dp,

@@ -101,10 +101,10 @@ object LiquidGlass {
     @Composable
     fun rememberGlassFillBrush(): Brush = remember {
         Brush.verticalGradient(
-            0.00f to Color(0xF0111624),
-            0.35f to Color(0xEC0B0F1A),
-            0.75f to Color(0xF0080B13),
-            1.00f to Color(0xF506080F)
+            0.00f to Color(0xF508080A),
+            0.35f to Color(0xF5040406),
+            0.75f to Color(0xF8020203),
+            1.00f to Color(0xFA000000)
         )
     }
 
@@ -136,10 +136,10 @@ fun Modifier.liquidGlass(
     val secondary = palette.getOrElse(1) { primary }
 
     val glassFill = Brush.verticalGradient(
-        0.00f to Color(0xF2121827),
-        0.25f to Color(0xEE0C101C),
-        0.70f to Color(0xF2080B14),
-        1.00f to Color(0xF6060810)
+        0.00f to Color(0xF509090B),
+        0.25f to Color(0xF5050507),
+        0.70f to Color(0xF8020203),
+        1.00f to Color(0xFA000000)
     )
 
     val rimBrush = Brush.linearGradient(
@@ -214,16 +214,16 @@ fun LiquidGlassButton(
     val fillBrush = if (filled) {
         Brush.verticalGradient(
             listOf(
-                glowColor.copy(alpha = 0.26f),
-                glowColor.copy(alpha = 0.12f),
-                Color(0xE0090D16)
+                glowColor.copy(alpha = 0.24f),
+                glowColor.copy(alpha = 0.10f),
+                Color(0xF0020204)
             )
         )
     } else {
         Brush.verticalGradient(
             listOf(
-                Color(0xEE101522),
-                Color(0xEC090D16)
+                Color(0xF209090B),
+                Color(0xF6020203)
             )
         )
     }
