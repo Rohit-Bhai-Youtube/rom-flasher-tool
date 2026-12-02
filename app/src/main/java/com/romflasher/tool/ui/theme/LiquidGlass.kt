@@ -523,7 +523,7 @@ fun LiquidGlassDockBar(
             .shadow(
                 elevation = 24.dp,
                 shape = dockShape,
-                spotColor = activeAccent.copy(alpha = 0.28f),
+                spotColor = Color.White.copy(alpha = 0.14f),
                 ambientColor = Color.Black.copy(alpha = 0.55f)
             )
             .clip(dockShape)
@@ -548,14 +548,14 @@ fun LiquidGlassDockBar(
             )
         }
 
-        // Layer 2: Crystal-clear Apple iOS 26 / VisionOS Liquid Glass tint + diagonal specular rim
+        // Layer 2: Crystal-clear neutral water glass tint + diagonal specular rim
         Box(
             modifier = Modifier
                 .matchParentSize()
                 .background(
                     Brush.verticalGradient(
-                        0.00f to Color.White.copy(alpha = 0.14f),
-                        0.50f to Color(0x241E293B),
+                        0.00f to Color.White.copy(alpha = 0.10f),
+                        0.50f to Color.White.copy(alpha = 0.03f),
                         1.00f to Color.White.copy(alpha = 0.06f)
                     )
                 )
@@ -660,7 +660,7 @@ fun LiquidGlassDockBar(
                         .shadow(
                             elevation = 10.dp,
                             shape = lensShape,
-                            spotColor = activeAccent.copy(alpha = 0.45f),
+                            spotColor = Color.White.copy(alpha = 0.22f),
                             ambientColor = Color.Black.copy(alpha = 0.35f)
                         )
                         .clip(lensShape)
@@ -690,8 +690,8 @@ fun LiquidGlassDockBar(
                             .matchParentSize()
                             .background(
                                 Brush.verticalGradient(
-                                    0.00f to Color.White.copy(alpha = 0.28f),
-                                    0.40f to activeAccent.copy(alpha = 0.14f),
+                                    0.00f to Color.White.copy(alpha = 0.22f),
+                                    0.45f to Color.White.copy(alpha = 0.04f),
                                     1.00f to Color.White.copy(alpha = 0.08f)
                                 )
                             )
@@ -711,8 +711,8 @@ fun LiquidGlassDockBar(
                                 width = 1.2.dp,
                                 brush = Brush.linearGradient(
                                     0.00f to Color.White.copy(alpha = 0.85f),
-                                    0.42f to activeAccent.copy(alpha = 0.38f),
-                                    0.75f to Color.White.copy(alpha = 0.15f),
+                                    0.42f to Color.White.copy(alpha = 0.28f),
+                                    0.75f to Color.White.copy(alpha = 0.14f),
                                     1.00f to Color.White.copy(alpha = 0.55f)
                                 ),
                                 shape = lensShape
