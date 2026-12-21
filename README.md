@@ -94,9 +94,9 @@ A huge thank you to every single subscriber who made this happen. ❤️ Downloa
 <!-- YT-SUBS:END -->
 
 <!-- YT-VIDEO:START -->
-<a href="https://www.youtube.com/watch?v=sxRHH1EacNY"><img src="https://i.ytimg.com/vi/sxRHH1EacNY/mqdefault.jpg" width="150" align="left" alt="Rom Flasher Tool For PC I all in one tool I"/></a>
-<a href="https://www.youtube.com/watch?v=sxRHH1EacNY"><b>Rom Flasher Tool For PC I all in one tool I</b></a><br/>
-<sub>🔥 LATEST&nbsp;&nbsp;·&nbsp;&nbsp;📅 30 Nov 2026</sub>
+<a href="https://www.youtube.com/watch?v=zKnPwzHmozU"><img src="https://i.ytimg.com/vi/zKnPwzHmozU/mqdefault.jpg" width="150" align="left" alt="guys please try my new apps"/></a>
+<a href="https://www.youtube.com/watch?v=zKnPwzHmozU"><b>guys please try my new apps</b></a><br/>
+<sub>🔥 LATEST&nbsp;&nbsp;·&nbsp;&nbsp;📅 21 Dec 2026</sub>
 <br clear="all"/>
 <br/>
 <a href="https://www.youtube.com/watch?v=v5adFI2we2M"><img src="https://i.ytimg.com/vi/v5adFI2we2M/mqdefault.jpg" width="150" align="left" alt="PixelExperience Plus on Mi Pad 5 📱 Android 13 Sideload Guide"/></a>
